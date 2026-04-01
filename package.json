@@ -1,0 +1,24 @@
+{
+  "name": "@xiaomingx/ai-coding-skills",
+  "version": "1.0.0",
+  "description": "Public AI coding skills for Antigravity",
+  "main": "install.js",
+  "bin": {
+    "install-skills": "./install.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "antigravity",
+    "ai",
+    "coding",
+    "skills"
+  ],
+  "author": "XiaomingX",
+  "license": "MIT",
+  "files": [
+    "skills",
+    "install.js"
+  ]
+}
